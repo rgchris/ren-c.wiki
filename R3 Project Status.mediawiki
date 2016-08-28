@@ -1,3 +1,0 @@
-__NOTOC__
-
-removed - link provided to http://www.rebol.com/rebol3/

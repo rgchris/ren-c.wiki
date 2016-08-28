@@ -1,1 +1,0 @@
-#REDIRECT [[GUI how-to: Styles]]

@@ -1,3 +1,0 @@
-'''RebDev''' is the Rebol development community messaging system.
-
-More soon -Carl

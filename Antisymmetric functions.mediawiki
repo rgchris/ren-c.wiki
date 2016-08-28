@@ -1,5 +1,0 @@
-Antisymmetric:
-
-Detab vs entab.
-
-Deline vs enline.

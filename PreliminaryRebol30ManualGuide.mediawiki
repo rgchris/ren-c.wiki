@@ -1,1 +1,0 @@
-#REDIRECT [[PreliminaryRebol30ManualGuide/ja]]
